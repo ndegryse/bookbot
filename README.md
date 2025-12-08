@@ -22,3 +22,5 @@
 
 <p>Bookbot is an extremely simple program but can be fun to use if you want to analyze books, essays, or random text.</p>
 <p>If you are someone who has trouble understanding dictionaries in python this is a simple way to effectively use them.</p>
+<p>This is a program I developed through <a href="https://boot.dev">Boot.dev</a>. If you are new to programming or need a course to help after finishing
+a degree, I highly recommend trying this bootcamp!</p>
